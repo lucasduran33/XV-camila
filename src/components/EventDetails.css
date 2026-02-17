@@ -1,0 +1,137 @@
+.event-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem;
+  padding: 5rem 1.5rem;
+}
+
+.event-section {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.event-icon-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 6px;
+  border: 1.5px solid rgba(10, 10, 40, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0a0a28;
+  margin-bottom: 0.8rem;
+}
+
+.event-question {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.8rem;
+  font-weight: 400;
+  color: #0a0a28;
+  margin: 0;
+}
+
+.event-main {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 5px;
+  color: #0a0a28;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.event-phrase {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 400;
+  font-style: italic;
+  color: rgba(10, 10, 40, 0.8);
+  margin: 0;
+  line-height: 1.8;
+  letter-spacing: 1px;
+  max-width: 300px;
+}
+
+.event-secondary {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 3px;
+  color: rgba(10, 10, 40, 0.85);
+  margin: 0;
+}
+
+.event-data {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #0a0a28;
+  margin: 0;
+}
+
+.event-data span {
+  font-weight: 500;
+  color: rgba(10, 10, 40, 0.7);
+}
+
+.event-link {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 4px;
+  color: #1e1e3c;
+  text-decoration: none;
+  border: 1.5px solid rgba(30, 30, 60, 0.4);
+  padding: 12px 34px;
+  margin-top: 0.8rem;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  background: transparent;
+  cursor: pointer;
+}
+
+.event-link:hover {
+  background: rgba(30, 30, 60, 0.1);
+}
+
+.map-container {
+  margin-top: 1.2rem;
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  animation: fadeIn 0.4s ease;
+}
+
+.map-container iframe {
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.map-open-link {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: #1e1e3c;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(30, 30, 60, 0.4);
+  padding-bottom: 2px;
+  transition: opacity 0.3s ease;
+}
+
+.map-open-link:hover {
+  opacity: 0.7;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

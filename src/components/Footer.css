@@ -1,0 +1,43 @@
+.footer {
+  text-align: center;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.footer-divider {
+  width: 40px;
+  height: 1px;
+  background: rgba(30, 30, 60, 0.25);
+  margin: 0 auto 1.5rem;
+}
+
+.footer-name {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2rem;
+  color: #1e1e3c;
+  margin: 0 0 0.3rem;
+}
+
+.footer-year {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 4px;
+  color: rgba(30, 30, 60, 0.6);
+  margin: 0 0 1.5rem;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+.footer-social-link {
+  color: #1e1e3c;
+  transition: opacity 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.footer-social-link:hover {
+  opacity: 0.6;
+}
